@@ -1,0 +1,40 @@
+﻿<Properties StartupConfiguration="{104682E0-1A45-4E08-8B22-263B3AE6BEEE}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.DistributeurBoissons PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="DistributeurBoissons/Program.cs">
+    <Files>
+      <File FileName="DistributeurBoissons/Program.cs" Line="36" Column="2" />
+      <File FileName="DistributeurBoissons/Distributeur.cs" Line="87" Column="10" />
+      <File FileName="DistributeurBoissons_Tests/UnitTest1.cs" Line="55" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="DistributeurBoissons" expanded="True">
+            <Node name="DistributeurBoissons" expanded="True">
+              <Node name="Dependencies" expanded="True" />
+              <Node name="Program.cs" selected="True" />
+            </Node>
+            <Node name="DistributeurBoissons_Tests" expanded="True" />
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.UnitTesting.TestPad">
+        <State name="__root__">
+          <Node name="DistributeurBoissons">
+            <Node name="DistributeurBoissons_Tests" expanded="True">
+              <Node name="DistributeurBoissons_Tests" expanded="True">
+                <Node name="TestDistributeur" expanded="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

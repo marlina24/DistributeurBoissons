@@ -1,0 +1,15 @@
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/bin/Debug/net7.0/DistributeurBoissons
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/bin/Debug/net7.0/DistributeurBoissons.deps.json
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/bin/Debug/net7.0/DistributeurBoissons.runtimeconfig.json
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/bin/Debug/net7.0/DistributeurBoissons.dll
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/bin/Debug/net7.0/DistributeurBoissons.pdb
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/DistributeurBoissons.csproj.AssemblyReference.cache
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/DistributeurBoissons.GeneratedMSBuildEditorConfig.editorconfig
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/DistributeurBoissons.AssemblyInfoInputs.cache
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/DistributeurBoissons.AssemblyInfo.cs
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/DistributeurBoissons.csproj.CoreCompileInputs.cache
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/DistributeurBoissons.dll
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/refint/DistributeurBoissons.dll
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/DistributeurBoissons.pdb
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/DistributeurBoissons.genruntimeconfig.cache
+/Users/victormarlina/Projects/DistributeurBoissons/DistributeurBoissons/obj/Debug/net7.0/ref/DistributeurBoissons.dll

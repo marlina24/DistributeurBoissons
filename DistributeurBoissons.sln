@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 25.0.1706.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DistributeurBoissons", "DistributeurBoissons\DistributeurBoissons.csproj", "{104682E0-1A45-4E08-8B22-263B3AE6BEEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DistributeurBoissons_Tests", "DistributeurBoissons_Tests\DistributeurBoissons_Tests.csproj", "{238A578A-55D6-47A2-873B-8DA0C89BA07D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{104682E0-1A45-4E08-8B22-263B3AE6BEEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{104682E0-1A45-4E08-8B22-263B3AE6BEEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{104682E0-1A45-4E08-8B22-263B3AE6BEEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{104682E0-1A45-4E08-8B22-263B3AE6BEEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{238A578A-55D6-47A2-873B-8DA0C89BA07D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{238A578A-55D6-47A2-873B-8DA0C89BA07D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{238A578A-55D6-47A2-873B-8DA0C89BA07D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{238A578A-55D6-47A2-873B-8DA0C89BA07D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A40B9E1B-B01E-4E8C-8402-3A8FC2F4A07B}
+	EndGlobalSection
+EndGlobal
